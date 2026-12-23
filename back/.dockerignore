@@ -1,0 +1,17 @@
+venv
+__pycache__
+.pytest_cache
+*.pyc
+.env
+.env.*
+.git
+.gitignore
+*.log
+uploads
+seed-assets
+fixtures
+tests
+scripts
+*.sh
+*.md
+.DS_Store
