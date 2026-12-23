@@ -1,0 +1,2 @@
+# Render native buildpack - installs from back/
+-r back/requirements.txt
