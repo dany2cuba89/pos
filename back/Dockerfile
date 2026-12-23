@@ -1,4 +1,4 @@
-FROM python:3.15-slim
+FROM python:3.12-slim
 
 WORKDIR /app
 
@@ -15,5 +15,5 @@ RUN mkdir -p /app/uploads/providers
 # Expose port
 EXPOSE 8020
 
-# Run uvicorn
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8020", "--reload"]
+# Run uvicorn (sin --reload en producción)
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8020"]
