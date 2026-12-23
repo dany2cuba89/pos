@@ -106,7 +106,10 @@
               ],
               "outputHashing": "all",
               "optimization": true,
-              "sourceMap": false
+              "sourceMap": false,
+              "server": false,
+              "ssr": false,
+              "outputMode": "static"
             },
             "staging": {
               "fileReplacements": [
