@@ -4,8 +4,9 @@ services:
     runtime: python
     region: frankfurt
     plan: free
-    buildCommand: "cd back && pip install --no-cache-dir -r requirements.txt"
-    startCommand: "cd back && uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    rootDir: back
+    buildCommand: "pip install --no-cache-dir -r ../requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
     healthCheckPath: /health
     envVars:
       - key: PYTHON_VERSION
@@ -50,5 +51,3 @@ services:
         value: "usd"
       - key: ALGORITHM
         value: "HS256"
-      - key: API_URL
-        value: https://pos-backend-dgy8.onrender.com/api
