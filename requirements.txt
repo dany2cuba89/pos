@@ -1,2 +1,10 @@
-# Render native buildpack - installs from back/
--r back/requirements.txt
+fastapi>=0.168.3
+uvicorn[standard]>=0.56.0
+sqlmodel>=0.0.50
+psycopg[binary]>=3.3.10
+pydantic-settings>=2.16.4
+bcrypt>=5.0.0
+python-jose[cryptography]>=3.5.0
+python-multipart>=0.0.21
+redis>=8.2.1
+slowapi>=0.1.9
